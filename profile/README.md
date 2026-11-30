@@ -31,4 +31,4 @@ Your login is in the dashboard after the first purchase. 1 GB for $1 works as a 
 
 ### Help
 
-Setup guides for curl, Python, Node, Playwright, Puppeteer and more are on the [blog](https://proxies.vision/blog), error codes in the [docs](https://proxies.vision/docs/proxy-errors).
+Tested code for curl, Python, Node.js, Go and PHP is in [examples](https://github.com/proxies-vision/examples). Setup guides are on the [blog](https://proxies.vision/blog), error codes in the [docs](https://proxies.vision/docs/proxy-errors).
