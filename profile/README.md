@@ -31,4 +31,4 @@ Your login is in the dashboard after the first purchase. 1 GB for $1 works as a 
 
 ### Help
 
-Tested code for curl, Python, Node.js, Go and PHP is in [examples](https://github.com/proxies-vision/examples). Setup guides are on the [blog](https://proxies.vision/blog), error codes in the [docs](https://proxies.vision/docs/proxy-errors).
+Check a proxy and see why it fails with [proxy-probe](https://github.com/proxies-vision/proxy-probe). Tested code for curl, Python, Node.js, Go and PHP is in [examples](https://github.com/proxies-vision/examples). Setup guides are on the [blog](https://proxies.vision/blog), error codes in the [docs](https://proxies.vision/docs/proxy-errors).
